@@ -32,8 +32,5 @@ jobs:
       - name: Verify Java Version
         run: java -version
 
-      - name: Intentional Failure Test
-        run: exit 1
-
       - name: Build and Run Tests
         run: chmod +x mvnw && ./mvnw -B clean verify

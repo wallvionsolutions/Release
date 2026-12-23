@@ -10,4 +10,7 @@ public class CodequalityApplication {
 		SpringApplication.run(CodequalityApplication.class, args);
 	}
 
+	public String getApplicationName() {
+		return "Code Quality Demo Application";
+	}
 }
